@@ -1,0 +1,11 @@
+0 HEAD
+1 SOUR Example
+1 GEDC
+2 VERS 5.5.1
+1 CHAR ANSEL
+0 @I1@ INDI
+1 NAME Jane /Smith/
+1 BIRT
+2 DATE 2 FEB 1910
+1 NOTE This is a sample GEDCOM 5.5.1 file (ANSEL charset).
+0 TRLR
