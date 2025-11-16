@@ -11,6 +11,7 @@ option(BUILD_TEST_SAMPLES "Build sample run target" ON)
 set(SRC_FILES
     main.cpp
     src/GedcomParser.cpp
+    src/GedcomWriter.cpp
 )
 
 add_executable(gedcom_parser ${SRC_FILES})
